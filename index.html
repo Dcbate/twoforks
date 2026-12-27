@@ -4,23 +4,109 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Two Forks: a dinner diary for two</title>
+  <meta name="description" content="An iPhone app for two people who eat together: suggest a dinner, cook it, score it and keep it.">
+  <meta property="og:title" content="Two Forks: a dinner diary for two">
+  <meta property="og:description" content="Suggest a dinner, cook it, score it and keep it, the two of you.">
+  <meta property="og:image" content="https://dcbate.github.io/twoforks/assets/table.jpg">
+  <meta name="apple-itunes-app" content="app-id=6847736817">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="site.css">
 </head>
-<body>
+<!-- Take "before-launch" off the body once the app is on the App Store: the download button then shows. -->
+<body class="home before-launch">
   <header class="bar">
     <a class="brand" href="./"><img src="assets/logo.svg" alt="" width="40" height="40">Two Forks</a>
     <nav aria-label="Pages"><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
   </header>
-  <main class="doc">
-    <h1>Two Forks</h1>
-    <p>A little dinner diary for the two of you, on iPhone. You each give dinner a score out of 10, and you can't see theirs until you've put yours in.</p>
-    <p><a href="support.html">Help and questions</a></p>
-    <p><a href="privacy.html">Privacy policy</a></p>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="fork-you" viewBox="0 0 24 24"><path d="M7 3V8A3 3 0 0 0 13 8V3M10 3V21" fill="none" stroke="#D63B2F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="fork-partner" viewBox="0 0 24 24"><path d="M7 3V8A3 3 0 0 0 13 8V3M10 3V21" fill="none" stroke="#3F7D4E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="forks-both" viewBox="0 0 24 24"><path d="M3 3V8A3 3 0 0 0 9 8V3M6 3V21" fill="none" stroke="#D63B2F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 3V8A3 3 0 0 0 18 8V3M15 3V21" fill="none" stroke="#3F7D4E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 24"><path d="M12 20C4 14.5 3 11 3 8.6A4.6 4.6 0 0 1 12 7a4.6 4.6 0 0 1 9 1.6c0 2.4-1 5.900-9 11.4Z" fill="none" stroke="#D63B2F" stroke-width="2.3" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <main>
+    <div class="table">
+      <video id="table" autoplay muted loop playsinline poster="assets/table.jpg" src="assets/table.mp4" aria-label="A paper animation of two forks. They suggest a dinner, cook it, score it and keep it."></video>
+      <button type="button" id="pause">Pause</button>
+    </div>
+
+    <section class="intro">
+      <h1>What shall we have tonight?</h1>
+      <p>Two Forks is a dinner diary for the two of you, on iPhone. One of you has an idea, you cook it, you both score it, and it's there to look back on.</p>
+      <div class="get">
+        <a class="store" href="https://apps.apple.com/app/id6847736817">Download on the App Store</a>
+        <p class="soon">It's on its way to the App Store.</p>
+      </div>
+    </section>
+
+    <div class="list">
+      <img class="screen week" src="assets/week.jpg" width="1206" height="1620" alt="A week in the app. A line runs down the middle: your dinners on the pink side, your partner's on the green, and the ones you cooked together across both.">
+
+      <section class="night words-left">
+        <div class="words">
+          <h2>Suggest it</h2>
+          <p>Pick a dinner from your cookbook or type one in, and say who's cooking. Your partner gets a notification and can say yes, not tonight, or send back another idea.</p>
+        </div>
+        <span class="mark you"><svg aria-hidden="true"><use href="#fork-you"/></svg></span>
+        <img class="shot" src="assets/suggest.jpg" width="722" height="912" loading="lazy" alt="Planning tomorrow in the app: pizza night picked from the cookbook, to be cooked together.">
+      </section>
+      <section class="night words-right">
+        <div class="words">
+          <h2>Cook it</h2>
+          <p>Each dish has its own page in your cookbook, with the photo and, if you like, the ingredients and method. Takeaways and nights out have pages too.</p>
+        </div>
+        <span class="mark both"><svg aria-hidden="true"><use href="#forks-both"/></svg></span>
+        <img class="shot" src="assets/cook.jpg" width="840" height="954" loading="lazy" alt="A cookbook page for Sunday roast: the photo, a score from each of you and the recipe tucked in a pocket.">
+      </section>
+      <section class="night words-left">
+        <div class="words">
+          <h2>Rate it</h2>
+          <p>You each give it a score out of ten. You can't see theirs until yours is in. If you land on the same number, you get a Snap.</p>
+        </div>
+        <span class="mark partner"><svg aria-hidden="true"><use href="#fork-partner"/></svg></span>
+        <img class="shot" src="assets/rate.jpg" width="840" height="1129" loading="lazy" alt="A night of tacos: your partner has rated it and their score stays hidden until you pick yours.">
+      </section>
+      <section class="night words-right">
+        <div class="words">
+          <h2>Keep it</h2>
+          <p>Every dinner stays in your diary with its photo, so you can look back over a week, a month or a year. The ones you want again are in the cookbook.</p>
+        </div>
+        <span class="mark out"><svg aria-hidden="true"><use href="#heart"/></svg></span>
+        <img class="shot" src="assets/keep.jpg" width="840" height="906" loading="lazy" alt="The Ours page of the cookbook: pizza night, spaghetti, Sunday roast and tacos, each with its score.">
+      </section>
+    </div>
+
+    <section class="watch" aria-label="Videos">
+      <figure class="phone">
+        <video controls playsinline preload="none" poster="assets/app.jpg" src="assets/app.mp4" width="590" height="1278"></video>
+        <figcaption><h2>The app</h2><p>Twenty seconds of it on an iPhone: the week, a score going in, and the cookbook.</p></figcaption>
+      </figure>
+      <figure class="paper">
+        <video controls playsinline preload="none" poster="assets/story.jpg" src="assets/story.mp4" width="720" height="1280"></video>
+        <figcaption><h2>A weekday, in paper</h2><p>Tash sends David an idea at lunch. By the evening it's cooked, scored and in the diary.</p></figcaption>
+      </figure>
+    </section>
+
+    <section class="kept">
+      <h2>Where your diary is kept</h2>
+      <p>On your iPhone and in your own iCloud. There's no Two Forks server and no account to make. No ads and no tracking. <a href="privacy.html">Read the privacy policy.</a></p>
+      <div class="get">
+        <a class="store" href="https://apps.apple.com/app/id6847736817">Download on the App Store</a>
+        <p class="soon">It's on its way to the App Store.</p>
+      </div>
+    </section>
   </main>
   <footer class="end">
     <p>Two Forks, a dinner diary for two.</p>
     <nav aria-label="Footer"><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
   </footer>
+  <script>
+    var video = document.getElementById('table'), button = document.getElementById('pause');
+    function label() { button.textContent = video.paused ? 'Play' : 'Pause'; }
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { video.removeAttribute('autoplay'); video.pause(); }
+    button.addEventListener('click', function () { video.paused ? video.play() : video.pause(); });
+    video.addEventListener('play', label); video.addEventListener('pause', label); label();
+  </script>
 </body>
 </html>
