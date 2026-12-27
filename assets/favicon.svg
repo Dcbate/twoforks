@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Two Forks">
+  <rect width="100" height="100" rx="22" fill="#8CA37A"/>
+  <g transform="translate(9.1 13.1) scale(0.93)" fill="none" stroke="#FFFDF9" stroke-linecap="round">
+    <g transform="translate(44,46) rotate(-27)">
+      <path d="M0 -34C0 -34 1 -4 -1 27" stroke-width="8"/>
+      <path d="M-9 -34C-9 -34 -10 -22 -8 -15" stroke-width="7"/>
+      <path d="M0 -35C0 -35 0 -22 0 -15" stroke-width="7"/>
+      <path d="M9 -33C9 -33 11 -21 8 -14" stroke-width="7"/>
+    </g>
+    <g transform="translate(44,42) rotate(29)">
+      <path d="M0 -34C0 -34 -1 -4 1 27" stroke-width="8"/>
+      <path d="M-9 -34C-9 -34 -11 -22 -8 -15" stroke-width="7"/>
+      <path d="M0 -35C0 -35 0 -22 0 -15" stroke-width="7"/>
+      <path d="M9 -33C9 -33 10 -21 8 -14" stroke-width="7"/>
+    </g>
+  </g>
+</svg>
